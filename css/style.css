@@ -1,0 +1,120 @@
+@import url(./fonts.css);
+
+:root {
+  --font-family: "Roboto", sans-serif;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: #1e1e1e;
+}
+
+button {
+  cursor: pointer;
+}
+
+.container {
+  width: 1200px;
+  margin-right: auto;
+  margin-left: auto;
+  padding: 0 60px;
+  background-color: #fff;
+}
+
+/*----- HEADER----- */
+
+.header {
+  .container {padding-top: 24px;
+    padding-bottom: 26px;
+    background: #f2f4ea;
+  }
+  .nav {
+    display: flex;
+    align-items: center;
+    gap: 241px;
+
+    justify-content: end;
+  }
+  .nav_list {
+    display: flex; 
+    align-items: center;
+  gap:40px
+  ;  
+  }
+  
+  .nav_btn {
+    border: 1px solid #1f4d36;
+border-radius: 100px;
+width: 164px;
+height: 42px;
+
+background-color: transparent;
+
+font-family: var(--font-family);
+font-weight: 400;
+font-size: 15px;
+line-height: 133%;
+color: #1f4d36;
+  }
+}
+/* -----HERO----- */
+.main {
+}
+
+.hero {
+  .container {
+    padding-bottom: 122px;
+    padding-top: 143px;
+
+    position: relative;
+  }
+
+  .hero_title {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 130px;
+    line-height: 94%;
+    color: #1f4d36;
+
+    padding-bottom: 66px;
+    width: 372px;
+  }
+
+  .hero_info {
+    width: 470px;
+
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 133%;
+    color: #1f4d36;
+
+    padding-bottom: 44px;
+  }
+
+  .hero_btn {
+    border-radius: 100px;
+    width: 241px;
+    height: 52px;
+
+    background: #1f4d36;
+
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 118%;
+    color: #cfe3cc;
+  }
+
+  .hero_img1 {
+    position: absolute;
+    top: 41px;
+    right: 60px;
+  }
+
+  .hero_img2 {
+    position: absolute;
+    top: 525px;
+    right: 211px;
+  }
+}
